@@ -48,6 +48,7 @@ Access the Application:
 
 Open a browser and navigate to http://localhost:8080/
 ## PROGRAM
+```
 spring-mvc-demo/
 ├── src/
 │   └── main/
@@ -60,9 +61,9 @@ spring-mvc-demo/
 │           │   └── index.html
 │           └── application.properties
 ├── pom.xml
-
+```
 ### pom.xml :
-
+```
 <project xmlns="http://maven.apache.org/POM/4.0.0"
          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 
@@ -94,9 +95,9 @@ spring-mvc-demo/
         </dependency>
     </dependencies>
 </project>
-
+```
 ### MvcApplication.java (Main Class):
-
+```
 package com.example.mvc;
 
 import org.springframework.boot.SpringApplication;
@@ -118,6 +119,7 @@ import org.springframework.ui.Model;
 import org.springframework.web.bind.annotation.GetMapping;
 
 @Controller
+```
 public class HomeController {
 
     @GetMapping("/")
@@ -126,8 +128,9 @@ public class HomeController {
         return "index";  // refers to index.html in templates folder
     }
 }
+```
 ### index.html (View – inside src/main/resources/templates/):
-
+```
 <!DOCTYPE html>
 <html xmlns:th="http://www.thymeleaf.org">
 <head>
@@ -137,8 +140,15 @@ public class HomeController {
     <h1 th:text="${message}">Default Message</h1>
 </body>
 </html>
-
+```
 ### application.properties:
  server.port=8081
 
 
+### OUPTUT
+
+<img width="1444" height="823" alt="image" src="https://github.com/user-attachments/assets/f073c3c9-8c36-4c07-a360-87bced0b74ad" />
+
+### RESULT
+
+Successfully created and executed a Spring Boot web application using Spring Web and Thymeleaf to display dynamic content on the browser.
